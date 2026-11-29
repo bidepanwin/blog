@@ -77,6 +77,8 @@ public/assets/moments/thumbnails/*
 .zcode/
 .codex-*.log
 research/
+# scratch files from one-off fetch/download scripts (AI-daily image sourcing)
+/.tmp_*
 
 # playwright
 .playwright-cli/
